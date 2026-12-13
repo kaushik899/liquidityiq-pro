@@ -7,6 +7,7 @@
 <meta name="description" content="An independent liquidity research prototype: multi currency cash allocation that stays funded under stress. Built by Prashasth Kaushik Guda. Synthetic data only.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#070b14;--bg2:#0c1322;--card:#101a2e;--line:#1e2a44;--ink:#eef2f8;--mute:#93a0b8;--gold:#d9b46a;--gold2:#f1d79c;--teal:#4fd1c5;--red:#f07167;--blue:#6ea8fe}
@@ -90,25 +91,93 @@ pre{overflow-x:auto;word-break:break-all}
 footer{padding:40px 0 60px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
 .reveal.in{opacity:1;transform:none}
+
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--teal),var(--gold2),var(--gold));z-index:50}
+#cursor{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(217,180,106,.07),transparent 60%);transition:opacity .4s;opacity:0}
+#flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.9}
+header .wrap{position:relative;z-index:2}
+.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.glass{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:24px;backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(0,0,0,.45);transform-style:preserve-3d;transition:transform .25s ease;animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.glass .top{display:flex;justify-content:space-between;align-items:center;font:500 11px 'JetBrains Mono';color:var(--mute);letter-spacing:1px;text-transform:uppercase}
+.live{display:inline-flex;align-items:center;gap:7px;color:var(--teal)}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(79,209,197,.6);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(79,209,197,0)}100%{box-shadow:0 0 0 0 rgba(79,209,197,0)}}
+.glass .big2{font:600 34px Fraunces,serif;margin:14px 0 2px}
+.glass .cap{color:var(--mute);font-size:12.5px}
+.mini{display:flex;align-items:flex-end;gap:10px;height:120px;margin:22px 0 8px;border-bottom:1px solid var(--line)}
+.mini div{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--teal),rgba(79,209,197,.15));height:0;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.minil{display:flex;gap:10px;font:500 10.5px 'JetBrains Mono';color:var(--mute)}.minil span{flex:1;text-align:center}
+.marquee{overflow:hidden;border-top:1px solid rgba(30,42,68,.6);border-bottom:1px solid rgba(30,42,68,.6);padding:18px 0;background:rgba(12,19,34,.6);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track2{display:flex;gap:56px;width:max-content;animation:slide 38s linear infinite;font:500 14px 'JetBrains Mono';color:var(--mute);white-space:nowrap}
+.track2 b{color:var(--gold);font-weight:500;margin-right:10px}
+@keyframes slide{to{transform:translateX(-50%)}}
+.card,.step,.panel{position:relative;overflow:hidden}
+.card:after,.step:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(217,180,106,.13),transparent 45%)}
+.card:hover:after,.step:hover:after{opacity:1}
+.tilt{transition:transform .2s ease,border-color .3s,opacity .8s ease}
+.flow{position:relative}
+.rail{grid-column:1/-1;height:2px;background:var(--line);border-radius:2px;position:relative;margin-bottom:6px;overflow:visible}
+.rail span{position:absolute;left:0;top:0;height:2px;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width 2.4s cubic-bezier(.4,0,.2,1)}
+.rail i{position:absolute;top:-5px;left:0;width:12px;height:12px;border-radius:50%;background:var(--gold2);box-shadow:0 0 18px var(--gold);opacity:0}
+.flow.in .rail span{width:100%}
+.flow.in .rail i{animation:run 3.2s cubic-bezier(.4,0,.2,1) .2s infinite}
+@keyframes run{0%{left:0;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:calc(100% - 12px);opacity:0}}
+.step{transition:transform .5s ease,opacity .8s ease,border-color .3s}
+.flow.in .step{border-color:rgba(217,180,106,.25)}
+nav ul a{position:relative;transition:color .2s}
+nav ul a.act{color:var(--ink)}
+nav ul a.act:after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--gold)}
+h2 .w{display:inline-block;opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+h2.in .w{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+#chart path.area{opacity:0;transition:opacity 1s ease .5s}#chart.drawn path.area{opacity:1}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);opacity:.35;pointer-events:none;z-index:0}
+section{position:relative;overflow:hidden}
+html,body{overflow-x:clip}
+section>.wrap{position:relative;z-index:1}
+.btn.gold{position:relative;overflow:hidden}
+.btn.gold:before{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.rail{display:none}#cursor{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.reveal,h2 .w{opacity:1!important;transform:none!important}}
+
 @media(max-width:900px){nav ul{display:none}.kpis{grid-template-columns:repeat(2,1fr)}.grid3,.big,.split,.me{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,1fr)}.limits{columns:1}.bars .row{grid-template-columns:120px 1fr 56px}}
 </style>
 </head>
 <body>
+<div id="progress"></div><div id="cursor"></div>
 <nav><div class="wrap"><a class="logo" href="#">Liquidity<b>IQ</b> Pro</a>
 <ul><li><a href="#problem">Problem</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#stress">Stress lab</a></li><li><a href="#ai">AI</a></li><li><a href="#evidence">Evidence</a></li><li><a href="#about">About</a></li></ul>
 <a class="btn ghost" href="https://github.com/kaushik899/liquidityiq-pro">View code</a></div></nav>
 
-<header><div class="glow"></div><div class="glow2"></div><div class="wrap">
+<header><canvas id="flow" aria-hidden="true"></canvas><div class="glow"></div><div class="glow2"></div><div class="wrap">
+<div class="hero"><div>
 <div class="eyebrow reveal">Independent liquidity research prototype</div>
 <h1 class="reveal">Earn on every pound.<br><em>Never miss a payment.</em></h1>
 <p class="lead reveal">A corporate treasurer holds cash in three currencies and owes payroll, tax and suppliers on fixed dates. LiquidityIQ Pro finds the allocation that earns the most income while staying fully funded through four stress scenarios, then proves it, reports it and logs every decision.</p>
 <div class="cta reveal"><a class="btn gold" href="#stress">Open the stress lab</a><a class="btn ghost" href="LiquidityIQ_Pro/Interview_Demo.html">Read the briefing</a></div>
+</div>
+<div class="glass reveal d2" id="glass">
+<div class="top"><span>GBP book · base case</span><span class="live"><i></i>verified</span></div>
+<div class="big2">£100.0m <span style="font:500 13px Inter;color:var(--mute)">cash</span></div>
+<div class="cap">Headroom after bills and the £8m reserve, £m</div>
+<div class="mini" id="mini"><div data-h="20"></div><div data-h="14.01"></div><div data-h="2.01"></div><div data-h="26"></div><div data-h="34"></div><div data-h="18"></div></div>
+<div class="minil"><span>d1</span><span>d7</span><span>d30</span><span>d90</span><span>d180</span><span>d365</span></div>
+<div class="cap" style="margin-top:14px">Every bar above zero: funded on every date.</div>
+</div>
+</div>
 <div class="kpis reveal">
 <div class="kpi"><div class="v" data-n="186.7" data-p="£" data-s="m">£0m</div><div class="l">Synthetic treasury in GBP terms</div></div>
 <div class="kpi"><div class="v" data-n="72" data-s="/72">0</div><div class="l">Stress checkpoints funded</div></div>
 <div class="kpi"><div class="v" data-n="150" data-s="/150">0</div><div class="l">Policy limits recomputed and passed</div></div>
 <div class="kpi"><div class="v" data-n="9.5" data-s=" ms">0</div><div class="l">Median full three currency run</div></div>
 </div></div></header>
+<div class="marquee" aria-hidden="true"><div class="track2">
+<span><b>01</b>HiGHS linear programme</span><span><b>02</b>Exact Decimal verification</span><span><b>03</b>4 stress scenarios × 6 horizons</span><span><b>04</b>TF-IDF evidence retrieval</span><span><b>05</b>Maker / checker approval</span><span><b>06</b>SHA-256 audit chain</span><span><b>07</b>NumPy · SciPy · scikit-learn</span><span><b>08</b>32 automated tests</span>
+<span><b>01</b>HiGHS linear programme</span><span><b>02</b>Exact Decimal verification</span><span><b>03</b>4 stress scenarios × 6 horizons</span><span><b>04</b>TF-IDF evidence retrieval</span><span><b>05</b>Maker / checker approval</span><span><b>06</b>SHA-256 audit chain</span><span><b>07</b>NumPy · SciPy · scikit-learn</span><span><b>08</b>32 automated tests</span>
+</div></div>
 
 <section id="problem"><div class="wrap">
 <div class="eyebrow reveal">The problem</div>
@@ -120,7 +189,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;border-top:1px solid
 <div class="card reveal"><div class="icon">03</div><h3>Things go wrong</h3><p>Funds can settle late, a bank can go offline for a week, credit spreads can widen. The plan has to survive all of it, not just a normal week.</p></div>
 </div></div></section>
 
-<section id="portfolio"><div class="wrap">
+<section id="portfolio"><div class="orb" style="width:420px;height:420px;right:-120px;top:80px;background:#4fd1c5"></div><div class="wrap">
 <div class="eyebrow reveal">The allocation</div>
 <h2 class="reveal">A linear programme picks the mix. A second, independent calculation checks it.</h2>
 <p class="sub reveal">For each currency the solver maximises net income across eight instruments, from bank deposits and money market funds to sovereign bills and commercial paper, subject to product caps, issuer caps, a credit cap, a duration limit and every stress constraint.</p>
@@ -149,7 +218,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;border-top:1px solid
 <section id="how"><div class="wrap">
 <div class="eyebrow reveal">How it works</div>
 <h2 class="reveal">From raw cash data to an approved board pack, with an audit trail.</h2>
-<div class="flow">
+<div class="flow" id="flowSteps"><div class="rail"><span></span><i></i></div>
 <div class="step reveal"><h4>Inputs</h4><p>Cash, obligations, reserve, yields, fees and caps per currency.</p></div>
 <div class="step reveal"><h4>Optimise</h4><p>HiGHS linear programme, solved per currency with stress constraints.</p></div>
 <div class="step reveal"><h4>Verify</h4><p>Every limit recomputed in exact decimals, outside the solver.</p></div>
@@ -158,7 +227,7 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:13px;border-top:1px solid
 <div class="step reveal"><h4>Approve</h4><p>Maker and checker review with a SHA-256 hash chain.</p></div>
 </div></div></section>
 
-<section id="ai"><div class="wrap">
+<section id="ai"><div class="orb" style="width:380px;height:380px;left:-140px;top:120px;background:#d9b46a"></div><div class="wrap">
 <div class="eyebrow reveal">AI, used carefully</div>
 <h2 class="reveal">The AI can find a fact. It is never allowed to invent one.</h2>
 <p class="sub reveal">Client questionnaires are a real cost for a liquidity business. The assistant uses a local TF-IDF retrieval model to match a question to stored, verified facts. If no fact supports an answer, it stops and escalates to a person.</p>
@@ -231,15 +300,52 @@ function draw(k){k=k||curS;curS=k;const cv=COV[curC][k],sym=C[curC].sym,mx=C[cur
 let g='';[0,.25,.5,.75,1].forEach(f=>{const v=f*mx;g+=`<line x1="70" x2="870" y1="${ys(v)}" y2="${ys(v)}" stroke="#1e2a44"/><text x="58" y="${ys(v)+4}" fill="#93a0b8" font-size="11" text-anchor="end">${sym}${+v.toFixed(1)}m</text>`});
 D.forEach((d,i)=>{g+=`<text x="${xs(i)}" y="328" fill="#93a0b8" font-size="11" text-anchor="middle">day ${d}</text>`});
 const REQ=cv.r,V=cv.a;const area=path(V)+' L'+xs(5)+' '+ys(REQ[5])+' '+REQ.slice().reverse().map((v,i)=>'L'+xs(5-i)+' '+ys(v)).join(' ')+' Z';
-g+=`<path d="${area}" fill="rgba(79,209,197,.10)"/>`;
+g+=`<path class="area" d="${area}" fill="rgba(79,209,197,.12)"/>`;
 g+=`<path d="${path(REQ)}" fill="none" stroke="#d9b46a" stroke-width="2.5" stroke-dasharray="6 6"/>`;
 g+=`<path class="ln" d="${path(V)}" fill="none" stroke="#4fd1c5" stroke-width="3"/>`;
 V.forEach((v,i)=>{const h=v-REQ[i];g+=`<circle cx="${xs(i)}" cy="${ys(v)}" r="5" fill="#4fd1c5"/><text x="${xs(i)}" y="${ys(v)-12}" fill="#eef2f8" font-size="11" text-anchor="middle">+${Math.max(0,h).toFixed(2)}</text>`});
-svg.innerHTML=g;const ln=svg.querySelector('.ln'),L=ln.getTotalLength();ln.style.strokeDasharray=L;ln.style.strokeDashoffset=L;ln.getBoundingClientRect();ln.style.transition='stroke-dashoffset 1.2s ease';ln.style.strokeDashoffset=0}
+svg.classList.remove('drawn');svg.innerHTML=g;requestAnimationFrame(()=>svg.classList.add('drawn'));const ln=svg.querySelector('.ln'),L=ln.getTotalLength();ln.style.strokeDasharray=L;ln.style.strokeDashoffset=L;ln.getBoundingClientRect();ln.style.transition='stroke-dashoffset 1.2s ease';ln.style.strokeDashoffset=0}
 Object.entries(S).forEach(([k,s])=>{const b=document.createElement('button');b.className='tab';b.dataset.k=k;b.textContent=s.n;b.onclick=()=>draw(k);sc.appendChild(b)});draw('redemption');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.querySelectorAll('.kpi .v').forEach(el=>{const n=+el.dataset.n,p=el.dataset.p||'',s=el.dataset.s||'',dec=n%1?1:0;let t0;function f(t){t0=t0||t;const k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);el.textContent=p+(n*e).toFixed(dec)+s;if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)});
+
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// smooth scroll
+let lenis=null;
+if(!RM&&window.Lenis){lenis=new Lenis({duration:1.15,easing:t=>1-Math.pow(1-t,4),smoothWheel:true});function raf(t){lenis.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length>1){e.preventDefault();lenis.scrollTo(id,{offset:-70})}}));}
+// progress + active nav
+const prog=document.getElementById('progress'),links=[...document.querySelectorAll('nav ul a')];
+function onScroll(){const s=scrollY,m=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${m>0?s/m:0})`;
+let cur='';document.querySelectorAll('section[id]').forEach(sec=>{if(sec.getBoundingClientRect().top<innerHeight*.4)cur=sec.id});links.forEach(l=>l.classList.toggle('act',l.getAttribute('href')==='#'+cur))}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+// word-by-word headings
+document.querySelectorAll('h2.reveal').forEach(h=>{h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span class="w" style="transition-delay:${i*45}ms">${w}</span>`).join(' ')});
+// stagger cards in grids
+document.querySelectorAll('.grid3,.big,.flow').forEach(g=>[...g.querySelectorAll('.reveal')].forEach((c,i)=>c.style.transitionDelay=(i*90)+'ms'));
+// flow rail
+const fs=document.getElementById('flowSteps');new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){fs.classList.add('in');o.disconnect()}}),{threshold:.3}).observe(fs);
+// mini bars
+const mini=document.getElementById('mini');setTimeout(()=>mini.querySelectorAll('div').forEach((d,i)=>setTimeout(()=>d.style.height=(d.dataset.h/34*100)+'%',i*120)),600);
+// pointer effects
+const fine=matchMedia('(pointer:fine)').matches,cur=document.getElementById('cursor');
+if(fine&&!RM){addEventListener('pointermove',e=>{cur.style.opacity=1;cur.style.transform=`translate(${e.clientX}px,${e.clientY}px)`},{passive:true});
+document.querySelectorAll('.card,.step').forEach(c=>{c.classList.add('tilt');c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty('--mx',x+'px');c.style.setProperty('--my',y+'px');c.style.transform=`perspective(900px) rotateX(${(y/r.height-.5)*-5}deg) rotateY(${(x/r.width-.5)*6}deg) translateY(-3px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+const gl=document.getElementById('glass');addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;gl.style.transform=`perspective(1000px) rotateY(${x*10}deg) rotateX(${-y*8}deg)`},{passive:true});}
+// hero liquidity flow canvas
+(function(){const cv=document.getElementById('flow');if(!cv)return;const cx=cv.getContext('2d');let W,H,dpr,ps=[],mx=.7,my=.4,vis=true;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);ps=Array.from({length:Math.round(W/9)},()=>mk(true))}
+function mk(rand){return{x:rand?Math.random()*W:-10,y:Math.random()*H,s:.4+Math.random()*1.1,l:Math.random()<.18,c:Math.random()<.5?'217,180,106':'79,209,197'}}
+function field(x,y,t){return Math.sin(x*.004+t*.0003)*1.2+Math.cos(y*.006-t*.0002)*.8+(my*H-y)*.0012}
+function step(t){if(vis){cx.fillStyle='rgba(7,11,20,.13)';cx.fillRect(0,0,W,H);
+for(const p of ps){const a=field(p.x,p.y,t)*.6;const nx=p.x+Math.cos(a)*p.s*1.6,ny=p.y+Math.sin(a)*p.s*1.6;const dx=p.x-mx*W,dy=p.y-my*H,d=Math.hypot(dx,dy);
+cx.strokeStyle=`rgba(${p.c},${p.l?.55:.22})`;cx.lineWidth=p.l?1.3:.8;cx.beginPath();cx.moveTo(p.x,p.y);p.x=nx+(d<160?dx/d*.9:0);p.y=ny+(d<160?dy/d*.9:0);cx.lineTo(p.x,p.y);cx.stroke();
+if(p.x>W+10||p.y<-10||p.y>H+10)Object.assign(p,mk(false))}}
+if(!RM)requestAnimationFrame(step)}
+size();addEventListener('resize',size);addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=(e.clientX-r.left)/r.width;my=(e.clientY-r.top)/r.height},{passive:true});
+new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(cv);
+if(RM){for(let i=0;i<220;i++){vis=true;step(i*16)}}else requestAnimationFrame(step)})();
 </script>
 </body>
 </html>
