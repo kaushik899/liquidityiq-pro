@@ -1,0 +1,8 @@
+PASS: HTML delivery and configuration
+PASS: calculation and board report endpoint
+PASS: supported and unsupported RFP
+PASS: external AI consent guard
+PASS: review and duplicate review blocked
+PASS: approval blocked for funding shortfalls
+PASS: impossible cash obligations rejected
+PASS: persisted audit chain and benchmark endpoint

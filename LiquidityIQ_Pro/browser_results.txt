@@ -1,0 +1,1 @@
+NOT VERIFIED: Chromium page.goto blocked by managed browser URL policy (net::ERR_BLOCKED_BY_ADMINISTRATOR). No screenshot or full visual/UI test could be completed. HTTP integration and JavaScript syntax checked separately.

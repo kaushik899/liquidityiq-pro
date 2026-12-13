@@ -1,0 +1,2648 @@
+{
+  "scenario": {
+    "client": "Aster Industrial Group (fictional)",
+    "as_of": "2026-12-07",
+    "data_status": "SYNTHETIC",
+    "policy": {
+      "issuer_cap": 45.0,
+      "credit_cap": 50.0,
+      "max_duration": 0.35
+    },
+    "robust": true,
+    "currency_cases": [
+      {
+        "currency": "GBP",
+        "cash": 100.0,
+        "reserve": 8.0,
+        "due": [
+          12.0,
+          6.0,
+          12.0,
+          16.0,
+          12.0,
+          16.0
+        ],
+        "fx_to_gbp": 1.0,
+        "products": [
+          {
+            "id": "cash",
+            "name": "Bank deposit",
+            "issuer": "Bank A",
+            "type": "Deposit",
+            "days": 0,
+            "duration": 0,
+            "credit": 1,
+            "cap": 35.0,
+            "gross_yield": 3.0,
+            "fee_bp": 0.0,
+            "net_yield": 3.0
+          },
+          {
+            "id": "gov",
+            "name": "Government MMF",
+            "issuer": "Manager B",
+            "type": "MMF",
+            "days": 1,
+            "duration": 0.07,
+            "credit": 0,
+            "cap": 45.0,
+            "gross_yield": 3.55,
+            "fee_bp": 12.0,
+            "net_yield": 3.4299999999999997
+          },
+          {
+            "id": "prime",
+            "name": "Prime MMF",
+            "issuer": "Manager C",
+            "type": "MMF",
+            "days": 1,
+            "duration": 0.12,
+            "credit": 1,
+            "cap": 30.0,
+            "gross_yield": 3.86,
+            "fee_bp": 15.0,
+            "net_yield": 3.71
+          },
+          {
+            "id": "bill30",
+            "name": "30-day sovereign bill",
+            "issuer": "Sovereign",
+            "type": "Bill",
+            "days": 30,
+            "duration": 0.0821917808219178,
+            "credit": 0,
+            "cap": 40.0,
+            "gross_yield": 3.74,
+            "fee_bp": 2.0,
+            "net_yield": 3.72
+          },
+          {
+            "id": "bill90",
+            "name": "90-day sovereign bill",
+            "issuer": "Sovereign",
+            "type": "Bill",
+            "days": 90,
+            "duration": 0.2465753424657534,
+            "credit": 0,
+            "cap": 40.0,
+            "gross_yield": 3.95,
+            "fee_bp": 2.0,
+            "net_yield": 3.93
+          },
+          {
+            "id": "cp",
+            "name": "180-day commercial paper",
+            "issuer": "Issuer D",
+            "type": "CP",
+            "days": 180,
+            "duration": 0.4931506849315068,
+            "credit": 1,
+            "cap": 20.0,
+            "gross_yield": 4.35,
+            "fee_bp": 5.0,
+            "net_yield": 4.3
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra-short bond fund",
+            "issuer": "Manager E",
+            "type": "Bond fund",
+            "days": 2,
+            "duration": 0.65,
+            "credit": 1,
+            "cap": 20.0,
+            "gross_yield": 4.25,
+            "fee_bp": 22.0,
+            "net_yield": 4.03
+          },
+          {
+            "id": "sma",
+            "name": "Illustrative 90-day separate account sleeve",
+            "issuer": "Manager F",
+            "type": "SMA",
+            "days": 90,
+            "duration": 0.22,
+            "credit": 1,
+            "cap": 25.0,
+            "gross_yield": 4.1,
+            "fee_bp": 18.0,
+            "net_yield": 3.9199999999999995
+          }
+        ]
+      },
+      {
+        "currency": "EUR",
+        "cash": 60.0,
+        "reserve": 4.8,
+        "due": [
+          7.199999999999999,
+          3.5999999999999996,
+          7.199999999999999,
+          9.6,
+          7.199999999999999,
+          9.6
+        ],
+        "fx_to_gbp": 0.86,
+        "products": [
+          {
+            "id": "cash",
+            "name": "Bank deposit",
+            "issuer": "Bank A",
+            "type": "Deposit",
+            "days": 0,
+            "duration": 0,
+            "credit": 1,
+            "cap": 35.0,
+            "gross_yield": 1.9,
+            "fee_bp": 0.0,
+            "net_yield": 1.9
+          },
+          {
+            "id": "gov",
+            "name": "Government MMF",
+            "issuer": "Manager B",
+            "type": "MMF",
+            "days": 1,
+            "duration": 0.07,
+            "credit": 0,
+            "cap": 45.0,
+            "gross_yield": 2.45,
+            "fee_bp": 12.0,
+            "net_yield": 2.33
+          },
+          {
+            "id": "prime",
+            "name": "Prime MMF",
+            "issuer": "Manager C",
+            "type": "MMF",
+            "days": 1,
+            "duration": 0.12,
+            "credit": 1,
+            "cap": 30.0,
+            "gross_yield": 2.76,
+            "fee_bp": 15.0,
+            "net_yield": 2.61
+          },
+          {
+            "id": "bill30",
+            "name": "30-day sovereign bill",
+            "issuer": "Sovereign",
+            "type": "Bill",
+            "days": 30,
+            "duration": 0.0821917808219178,
+            "credit": 0,
+            "cap": 40.0,
+            "gross_yield": 2.64,
+            "fee_bp": 2.0,
+            "net_yield": 2.62
+          },
+          {
+            "id": "bill90",
+            "name": "90-day sovereign bill",
+            "issuer": "Sovereign",
+            "type": "Bill",
+            "days": 90,
+            "duration": 0.2465753424657534,
+            "credit": 0,
+            "cap": 40.0,
+            "gross_yield": 2.85,
+            "fee_bp": 2.0,
+            "net_yield": 2.83
+          },
+          {
+            "id": "cp",
+            "name": "180-day commercial paper",
+            "issuer": "Issuer D",
+            "type": "CP",
+            "days": 180,
+            "duration": 0.4931506849315068,
+            "credit": 1,
+            "cap": 20.0,
+            "gross_yield": 3.25,
+            "fee_bp": 5.0,
+            "net_yield": 3.2
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra-short bond fund",
+            "issuer": "Manager E",
+            "type": "Bond fund",
+            "days": 2,
+            "duration": 0.65,
+            "credit": 1,
+            "cap": 20.0,
+            "gross_yield": 3.15,
+            "fee_bp": 22.0,
+            "net_yield": 2.9299999999999997
+          },
+          {
+            "id": "sma",
+            "name": "Illustrative 90-day separate account sleeve",
+            "issuer": "Manager F",
+            "type": "SMA",
+            "days": 90,
+            "duration": 0.22,
+            "credit": 1,
+            "cap": 25.0,
+            "gross_yield": 3.0,
+            "fee_bp": 18.0,
+            "net_yield": 2.82
+          }
+        ]
+      },
+      {
+        "currency": "USD",
+        "cash": 45.0,
+        "reserve": 3.6,
+        "due": [
+          5.3999999999999995,
+          2.6999999999999997,
+          5.3999999999999995,
+          7.2,
+          5.3999999999999995,
+          7.2
+        ],
+        "fx_to_gbp": 0.78,
+        "products": [
+          {
+            "id": "cash",
+            "name": "Bank deposit",
+            "issuer": "Bank A",
+            "type": "Deposit",
+            "days": 0,
+            "duration": 0,
+            "credit": 1,
+            "cap": 35.0,
+            "gross_yield": 3.35,
+            "fee_bp": 0.0,
+            "net_yield": 3.35
+          },
+          {
+            "id": "gov",
+            "name": "Government MMF",
+            "issuer": "Manager B",
+            "type": "MMF",
+            "days": 1,
+            "duration": 0.07,
+            "credit": 0,
+            "cap": 45.0,
+            "gross_yield": 3.9,
+            "fee_bp": 12.0,
+            "net_yield": 3.78
+          },
+          {
+            "id": "prime",
+            "name": "Prime MMF",
+            "issuer": "Manager C",
+            "type": "MMF",
+            "days": 1,
+            "duration": 0.12,
+            "credit": 1,
+            "cap": 30.0,
+            "gross_yield": 4.21,
+            "fee_bp": 15.0,
+            "net_yield": 4.06
+          },
+          {
+            "id": "bill30",
+            "name": "30-day sovereign bill",
+            "issuer": "Sovereign",
+            "type": "Bill",
+            "days": 30,
+            "duration": 0.0821917808219178,
+            "credit": 0,
+            "cap": 40.0,
+            "gross_yield": 4.09,
+            "fee_bp": 2.0,
+            "net_yield": 4.07
+          },
+          {
+            "id": "bill90",
+            "name": "90-day sovereign bill",
+            "issuer": "Sovereign",
+            "type": "Bill",
+            "days": 90,
+            "duration": 0.2465753424657534,
+            "credit": 0,
+            "cap": 40.0,
+            "gross_yield": 4.3,
+            "fee_bp": 2.0,
+            "net_yield": 4.28
+          },
+          {
+            "id": "cp",
+            "name": "180-day commercial paper",
+            "issuer": "Issuer D",
+            "type": "CP",
+            "days": 180,
+            "duration": 0.4931506849315068,
+            "credit": 1,
+            "cap": 20.0,
+            "gross_yield": 4.7,
+            "fee_bp": 5.0,
+            "net_yield": 4.65
+          },
+          {
+            "id": "ultra",
+            "name": "Ultra-short bond fund",
+            "issuer": "Manager E",
+            "type": "Bond fund",
+            "days": 2,
+            "duration": 0.65,
+            "credit": 1,
+            "cap": 20.0,
+            "gross_yield": 4.6,
+            "fee_bp": 22.0,
+            "net_yield": 4.38
+          },
+          {
+            "id": "sma",
+            "name": "Illustrative 90-day separate account sleeve",
+            "issuer": "Manager F",
+            "type": "SMA",
+            "days": 90,
+            "duration": 0.22,
+            "credit": 1,
+            "cap": 25.0,
+            "gross_yield": 4.45,
+            "fee_bp": 18.0,
+            "net_yield": 4.2700000000000005
+          }
+        ]
+      }
+    ]
+  },
+  "currencies": [
+    {
+      "currency": "GBP",
+      "cash": 100.0,
+      "fx": 1.0,
+      "income": 3.745981981981982,
+      "yield_pct": 3.745981981981982,
+      "duration": 0.21629565181619978,
+      "credit_pct": 50.0,
+      "allocation": [
+        {
+          "id": "cash",
+          "name": "Bank deposit",
+          "issuer": "Bank A",
+          "type": "Deposit",
+          "days": 0,
+          "duration": 0,
+          "credit": 1,
+          "cap": 35.0,
+          "gross_yield": 3.0,
+          "fee_bp": 0.0,
+          "net_yield": 3.0,
+          "amount": 20.0,
+          "weight": 20.0
+        },
+        {
+          "id": "gov",
+          "name": "Government MMF",
+          "issuer": "Manager B",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.07,
+          "credit": 0,
+          "cap": 45.0,
+          "gross_yield": 3.55,
+          "fee_bp": 12.0,
+          "net_yield": 3.4299999999999997,
+          "amount": 10.01001001001001,
+          "weight": 10.01001001001001
+        },
+        {
+          "id": "prime",
+          "name": "Prime MMF",
+          "issuer": "Manager C",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.12,
+          "credit": 1,
+          "cap": 30.0,
+          "gross_yield": 3.86,
+          "fee_bp": 15.0,
+          "net_yield": 3.71,
+          "amount": 9.98998998998999,
+          "weight": 9.98998998998999
+        },
+        {
+          "id": "bill30",
+          "name": "30-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 30,
+          "duration": 0.0821917808219178,
+          "credit": 0,
+          "cap": 40.0,
+          "gross_yield": 3.74,
+          "fee_bp": 2.0,
+          "net_yield": 3.72,
+          "amount": 0.0,
+          "weight": 0.0
+        },
+        {
+          "id": "bill90",
+          "name": "90-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 90,
+          "duration": 0.2465753424657534,
+          "credit": 0,
+          "cap": 40.0,
+          "gross_yield": 3.95,
+          "fee_bp": 2.0,
+          "net_yield": 3.93,
+          "amount": 39.98998998998999,
+          "weight": 39.98998998998999
+        },
+        {
+          "id": "cp",
+          "name": "180-day commercial paper",
+          "issuer": "Issuer D",
+          "type": "CP",
+          "days": 180,
+          "duration": 0.4931506849315068,
+          "credit": 1,
+          "cap": 20.0,
+          "gross_yield": 4.35,
+          "fee_bp": 5.0,
+          "net_yield": 4.3,
+          "amount": 20.0,
+          "weight": 20.0
+        },
+        {
+          "id": "ultra",
+          "name": "Ultra-short bond fund",
+          "issuer": "Manager E",
+          "type": "Bond fund",
+          "days": 2,
+          "duration": 0.65,
+          "credit": 1,
+          "cap": 20.0,
+          "gross_yield": 4.25,
+          "fee_bp": 22.0,
+          "net_yield": 4.03,
+          "amount": 0.010010010010010006,
+          "weight": 0.010010010010010006
+        },
+        {
+          "id": "sma",
+          "name": "Illustrative 90-day separate account sleeve",
+          "issuer": "Manager F",
+          "type": "SMA",
+          "days": 90,
+          "duration": 0.22,
+          "credit": 1,
+          "cap": 25.0,
+          "gross_yield": 4.1,
+          "fee_bp": 18.0,
+          "net_yield": 3.9199999999999995,
+          "amount": 0.0,
+          "weight": 0.0
+        }
+      ],
+      "checks": [
+        {
+          "name": "Budget",
+          "actual": 100.0,
+          "limit": 100.0,
+          "op": "=",
+          "pass_": true,
+          "slack": -6e-18
+        },
+        {
+          "name": "cash non-negative",
+          "actual": 20.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 20.0
+        },
+        {
+          "name": "cash cap",
+          "actual": 20.0,
+          "limit": 35.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 15.0
+        },
+        {
+          "name": "gov non-negative",
+          "actual": 10.01001001001001,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 10.01001001001001
+        },
+        {
+          "name": "gov cap",
+          "actual": 10.01001001001001,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 34.98998998998999
+        },
+        {
+          "name": "prime non-negative",
+          "actual": 9.98998998998999,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 9.98998998998999
+        },
+        {
+          "name": "prime cap",
+          "actual": 9.98998998998999,
+          "limit": 30.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 20.01001001001001
+        },
+        {
+          "name": "bill30 non-negative",
+          "actual": 0.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "bill30 cap",
+          "actual": 0.0,
+          "limit": 40.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 40.0
+        },
+        {
+          "name": "bill90 non-negative",
+          "actual": 39.98998998998999,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 39.98998998998999
+        },
+        {
+          "name": "bill90 cap",
+          "actual": 39.98998998998999,
+          "limit": 40.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 0.01001001001001
+        },
+        {
+          "name": "cp non-negative",
+          "actual": 20.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 20.0
+        },
+        {
+          "name": "cp cap",
+          "actual": 20.0,
+          "limit": 20.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "ultra non-negative",
+          "actual": 0.010010010010010006,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.010010010010010006
+        },
+        {
+          "name": "ultra cap",
+          "actual": 0.010010010010010006,
+          "limit": 20.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 19.98998998998999
+        },
+        {
+          "name": "sma non-negative",
+          "actual": 0.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "sma cap",
+          "actual": 0.0,
+          "limit": 25.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 25.0
+        },
+        {
+          "name": "Bank A concentration",
+          "actual": 20.0,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 25.0
+        },
+        {
+          "name": "Issuer D concentration",
+          "actual": 20.0,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 25.0
+        },
+        {
+          "name": "Manager B concentration",
+          "actual": 10.01001001001001,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 34.98998998998999
+        },
+        {
+          "name": "Manager C concentration",
+          "actual": 9.98998998998999,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 35.01001001001001
+        },
+        {
+          "name": "Manager E concentration",
+          "actual": 0.010010010010010006,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 44.98998998998999
+        },
+        {
+          "name": "Manager F concentration",
+          "actual": 0.0,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 45.0
+        },
+        {
+          "name": "Sovereign concentration",
+          "actual": 39.98998998998999,
+          "limit": 45.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 5.01001001001001
+        },
+        {
+          "name": "Credit category cap",
+          "actual": 50.0,
+          "limit": 50.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": -6e-18
+        },
+        {
+          "name": "Dollar duration (native millions \u00d7 years)",
+          "actual": 21.629565181619974,
+          "limit": 35.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 13.370434818380026
+        },
+        {
+          "name": "base day 1 coverage",
+          "actual": 40.0,
+          "limit": 20.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 20.0
+        },
+        {
+          "name": "base day 7 coverage",
+          "actual": 40.01001001001001,
+          "limit": 26.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 14.01001001001001
+        },
+        {
+          "name": "base day 30 coverage",
+          "actual": 40.01001001001001,
+          "limit": 38.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 2.01001001001001
+        },
+        {
+          "name": "base day 90 coverage",
+          "actual": 80.0,
+          "limit": 54.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 26.0
+        },
+        {
+          "name": "base day 180 coverage",
+          "actual": 100.0,
+          "limit": 66.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 34.0
+        },
+        {
+          "name": "base day 365 coverage",
+          "actual": 100.0,
+          "limit": 82.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 18.0
+        },
+        {
+          "name": "redemption day 1 coverage",
+          "actual": 20.0,
+          "limit": 20.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "redemption day 7 coverage",
+          "actual": 30.0,
+          "limit": 30.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": -1e-17
+        },
+        {
+          "name": "redemption day 30 coverage",
+          "actual": 39.9498998998999,
+          "limit": 38.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1.9498998998999
+        },
+        {
+          "name": "redemption day 90 coverage",
+          "actual": 79.93988988988988,
+          "limit": 54.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 25.93988988988989
+        },
+        {
+          "name": "redemption day 180 coverage",
+          "actual": 99.93988988988988,
+          "limit": 66.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 33.93988988988989
+        },
+        {
+          "name": "redemption day 365 coverage",
+          "actual": 99.93988988988988,
+          "limit": 82.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 17.93988988988989
+        },
+        {
+          "name": "credit day 1 coverage",
+          "actual": 29.97001001001001,
+          "limit": 20.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 9.97001001001001
+        },
+        {
+          "name": "credit day 7 coverage",
+          "actual": 39.86980980980981,
+          "limit": 26.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 13.86980980980981
+        },
+        {
+          "name": "credit day 30 coverage",
+          "actual": 39.86980980980981,
+          "limit": 38.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1.8698098098098097
+        },
+        {
+          "name": "credit day 90 coverage",
+          "actual": 79.8597997997998,
+          "limit": 54.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 25.8597997997998
+        },
+        {
+          "name": "credit day 180 coverage",
+          "actual": 79.8597997997998,
+          "limit": 66.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 13.8597997997998
+        },
+        {
+          "name": "credit day 365 coverage",
+          "actual": 99.3597997997998,
+          "limit": 82.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 17.3597997997998
+        },
+        {
+          "name": "outage day 1 coverage",
+          "actual": 20.0,
+          "limit": 20.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "outage day 7 coverage",
+          "actual": 40.01001001001001,
+          "limit": 26.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 14.01001001001001
+        },
+        {
+          "name": "outage day 30 coverage",
+          "actual": 40.01001001001001,
+          "limit": 38.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 2.01001001001001
+        },
+        {
+          "name": "outage day 90 coverage",
+          "actual": 80.0,
+          "limit": 54.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 26.0
+        },
+        {
+          "name": "outage day 180 coverage",
+          "actual": 100.0,
+          "limit": 66.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 34.0
+        },
+        {
+          "name": "outage day 365 coverage",
+          "actual": 100.0,
+          "limit": 82.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 18.0
+        }
+      ],
+      "coverage": [
+        {
+          "scenario": "base",
+          "day": 1,
+          "available": 40.0,
+          "required": 20.0,
+          "headroom": 20.0,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 7,
+          "available": 40.01001001001001,
+          "required": 26.0,
+          "headroom": 14.01001001001001,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 30,
+          "available": 40.01001001001001,
+          "required": 38.0,
+          "headroom": 2.01001001001001,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 90,
+          "available": 80.0,
+          "required": 54.0,
+          "headroom": 26.0,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 180,
+          "available": 100.0,
+          "required": 66.0,
+          "headroom": 34.0,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 365,
+          "available": 100.0,
+          "required": 82.0,
+          "headroom": 18.0,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 1,
+          "available": 20.0,
+          "required": 20.0,
+          "headroom": 0.0,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 7,
+          "available": 30.0,
+          "required": 30.0,
+          "headroom": -1e-17,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 30,
+          "available": 39.9498998998999,
+          "required": 38.0,
+          "headroom": 1.9498998998999,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 90,
+          "available": 79.93988988988988,
+          "required": 54.0,
+          "headroom": 25.93988988988989,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 180,
+          "available": 99.93988988988988,
+          "required": 66.0,
+          "headroom": 33.93988988988989,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 365,
+          "available": 99.93988988988988,
+          "required": 82.0,
+          "headroom": 17.93988988988989,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 1,
+          "available": 29.97001001001001,
+          "required": 20.0,
+          "headroom": 9.97001001001001,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 7,
+          "available": 39.86980980980981,
+          "required": 26.0,
+          "headroom": 13.86980980980981,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 30,
+          "available": 39.86980980980981,
+          "required": 38.0,
+          "headroom": 1.8698098098098097,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 90,
+          "available": 79.8597997997998,
+          "required": 54.0,
+          "headroom": 25.8597997997998,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 180,
+          "available": 79.8597997997998,
+          "required": 66.0,
+          "headroom": 13.8597997997998,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 365,
+          "available": 99.3597997997998,
+          "required": 82.0,
+          "headroom": 17.3597997997998,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 1,
+          "available": 20.0,
+          "required": 20.0,
+          "headroom": 0.0,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 7,
+          "available": 40.01001001001001,
+          "required": 26.0,
+          "headroom": 14.01001001001001,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 30,
+          "available": 40.01001001001001,
+          "required": 38.0,
+          "headroom": 2.01001001001001,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 90,
+          "available": 80.0,
+          "required": 54.0,
+          "headroom": 26.0,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 180,
+          "available": 100.0,
+          "required": 66.0,
+          "headroom": 34.0,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 365,
+          "available": 100.0,
+          "required": 82.0,
+          "headroom": 18.0,
+          "pass_": true
+        }
+      ],
+      "rate_shocks": [
+        {
+          "bp": -100,
+          "pnl": 0.21629565181619978
+        },
+        {
+          "bp": -50,
+          "pnl": 0.10814782590809989
+        },
+        {
+          "bp": 50,
+          "pnl": -0.10814782590809989
+        },
+        {
+          "bp": 100,
+          "pnl": -0.21629565181619978
+        }
+      ],
+      "stress_failures": 0,
+      "baseline": {
+        "income": 3.952,
+        "yield_pct": 3.952,
+        "stress_failures": 3
+      }
+    },
+    {
+      "currency": "EUR",
+      "cash": 60.0,
+      "fx": 0.86,
+      "income": 1.5875891891891891,
+      "yield_pct": 2.645981981981982,
+      "duration": 0.21629565181619975,
+      "credit_pct": 50.0,
+      "allocation": [
+        {
+          "id": "cash",
+          "name": "Bank deposit",
+          "issuer": "Bank A",
+          "type": "Deposit",
+          "days": 0,
+          "duration": 0,
+          "credit": 1,
+          "cap": 35.0,
+          "gross_yield": 1.9,
+          "fee_bp": 0.0,
+          "net_yield": 1.9,
+          "amount": 12.0,
+          "weight": 20.0
+        },
+        {
+          "id": "gov",
+          "name": "Government MMF",
+          "issuer": "Manager B",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.07,
+          "credit": 0,
+          "cap": 45.0,
+          "gross_yield": 2.45,
+          "fee_bp": 12.0,
+          "net_yield": 2.33,
+          "amount": 6.006006006006006,
+          "weight": 10.01001001001001
+        },
+        {
+          "id": "prime",
+          "name": "Prime MMF",
+          "issuer": "Manager C",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.12,
+          "credit": 1,
+          "cap": 30.0,
+          "gross_yield": 2.76,
+          "fee_bp": 15.0,
+          "net_yield": 2.61,
+          "amount": 5.9939939939939935,
+          "weight": 9.98998998998999
+        },
+        {
+          "id": "bill30",
+          "name": "30-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 30,
+          "duration": 0.0821917808219178,
+          "credit": 0,
+          "cap": 40.0,
+          "gross_yield": 2.64,
+          "fee_bp": 2.0,
+          "net_yield": 2.62,
+          "amount": 0.0,
+          "weight": 0.0
+        },
+        {
+          "id": "bill90",
+          "name": "90-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 90,
+          "duration": 0.2465753424657534,
+          "credit": 0,
+          "cap": 40.0,
+          "gross_yield": 2.85,
+          "fee_bp": 2.0,
+          "net_yield": 2.83,
+          "amount": 23.993993993993993,
+          "weight": 39.989989989989986
+        },
+        {
+          "id": "cp",
+          "name": "180-day commercial paper",
+          "issuer": "Issuer D",
+          "type": "CP",
+          "days": 180,
+          "duration": 0.4931506849315068,
+          "credit": 1,
+          "cap": 20.0,
+          "gross_yield": 3.25,
+          "fee_bp": 5.0,
+          "net_yield": 3.2,
+          "amount": 12.0,
+          "weight": 20.0
+        },
+        {
+          "id": "ultra",
+          "name": "Ultra-short bond fund",
+          "issuer": "Manager E",
+          "type": "Bond fund",
+          "days": 2,
+          "duration": 0.65,
+          "credit": 1,
+          "cap": 20.0,
+          "gross_yield": 3.15,
+          "fee_bp": 22.0,
+          "net_yield": 2.9299999999999997,
+          "amount": 0.006006006006006537,
+          "weight": 0.010010010010010895
+        },
+        {
+          "id": "sma",
+          "name": "Illustrative 90-day separate account sleeve",
+          "issuer": "Manager F",
+          "type": "SMA",
+          "days": 90,
+          "duration": 0.22,
+          "credit": 1,
+          "cap": 25.0,
+          "gross_yield": 3.0,
+          "fee_bp": 18.0,
+          "net_yield": 2.82,
+          "amount": 0.0,
+          "weight": 0.0
+        }
+      ],
+      "checks": [
+        {
+          "name": "Budget",
+          "actual": 60.0,
+          "limit": 60.0,
+          "op": "=",
+          "pass_": true,
+          "slack": -9.63e-16
+        },
+        {
+          "name": "cash non-negative",
+          "actual": 12.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 12.0
+        },
+        {
+          "name": "cash cap",
+          "actual": 12.0,
+          "limit": 21.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 9.0
+        },
+        {
+          "name": "gov non-negative",
+          "actual": 6.006006006006006,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 6.006006006006006
+        },
+        {
+          "name": "gov cap",
+          "actual": 6.006006006006006,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 20.993993993993993
+        },
+        {
+          "name": "prime non-negative",
+          "actual": 5.9939939939939935,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 5.9939939939939935
+        },
+        {
+          "name": "prime cap",
+          "actual": 5.9939939939939935,
+          "limit": 18.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 12.006006006006006
+        },
+        {
+          "name": "bill30 non-negative",
+          "actual": 0.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "bill30 cap",
+          "actual": 0.0,
+          "limit": 24.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 24.0
+        },
+        {
+          "name": "bill90 non-negative",
+          "actual": 23.993993993993993,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 23.993993993993993
+        },
+        {
+          "name": "bill90 cap",
+          "actual": 23.993993993993993,
+          "limit": 24.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 0.006006006006007
+        },
+        {
+          "name": "cp non-negative",
+          "actual": 12.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 12.0
+        },
+        {
+          "name": "cp cap",
+          "actual": 12.0,
+          "limit": 12.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "ultra non-negative",
+          "actual": 0.006006006006006537,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.006006006006006537
+        },
+        {
+          "name": "ultra cap",
+          "actual": 0.006006006006006537,
+          "limit": 12.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 11.993993993993993
+        },
+        {
+          "name": "sma non-negative",
+          "actual": 0.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "sma cap",
+          "actual": 0.0,
+          "limit": 15.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 15.0
+        },
+        {
+          "name": "Bank A concentration",
+          "actual": 12.0,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 15.0
+        },
+        {
+          "name": "Issuer D concentration",
+          "actual": 12.0,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 15.0
+        },
+        {
+          "name": "Manager B concentration",
+          "actual": 6.006006006006006,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 20.993993993993993
+        },
+        {
+          "name": "Manager C concentration",
+          "actual": 5.9939939939939935,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 21.006006006006007
+        },
+        {
+          "name": "Manager E concentration",
+          "actual": 0.006006006006006537,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 26.993993993993993
+        },
+        {
+          "name": "Manager F concentration",
+          "actual": 0.0,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 27.0
+        },
+        {
+          "name": "Sovereign concentration",
+          "actual": 23.993993993993993,
+          "limit": 27.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 3.006006006006007
+        },
+        {
+          "name": "Credit category cap",
+          "actual": 30.0,
+          "limit": 30.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": -3.7e-17
+        },
+        {
+          "name": "Dollar duration (native millions \u00d7 years)",
+          "actual": 12.977739108971985,
+          "limit": 21.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 8.022260891028015
+        },
+        {
+          "name": "base day 1 coverage",
+          "actual": 24.0,
+          "limit": 11.999999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 12.0
+        },
+        {
+          "name": "base day 7 coverage",
+          "actual": 24.006006006006007,
+          "limit": 15.599999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 8.406006006006008
+        },
+        {
+          "name": "base day 30 coverage",
+          "actual": 24.006006006006007,
+          "limit": 22.799999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1.2060060060060085
+        },
+        {
+          "name": "base day 90 coverage",
+          "actual": 48.0,
+          "limit": 32.4,
+          "op": ">=",
+          "pass_": true,
+          "slack": 15.600000000000001
+        },
+        {
+          "name": "base day 180 coverage",
+          "actual": 60.0,
+          "limit": 39.599999999999994,
+          "op": ">=",
+          "pass_": true,
+          "slack": 20.400000000000002
+        },
+        {
+          "name": "base day 365 coverage",
+          "actual": 60.0,
+          "limit": 49.199999999999996,
+          "op": ">=",
+          "pass_": true,
+          "slack": 10.800000000000002
+        },
+        {
+          "name": "redemption day 1 coverage",
+          "actual": 12.0,
+          "limit": 11.999999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1e-15
+        },
+        {
+          "name": "redemption day 7 coverage",
+          "actual": 18.0,
+          "limit": 18.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1.394e-15
+        },
+        {
+          "name": "redemption day 30 coverage",
+          "actual": 23.96993993993994,
+          "limit": 22.799999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1.1699399399399424
+        },
+        {
+          "name": "redemption day 90 coverage",
+          "actual": 47.96393393393393,
+          "limit": 32.4,
+          "op": ">=",
+          "pass_": true,
+          "slack": 15.563933933933935
+        },
+        {
+          "name": "redemption day 180 coverage",
+          "actual": 59.96393393393393,
+          "limit": 39.599999999999994,
+          "op": ">=",
+          "pass_": true,
+          "slack": 20.363933933933936
+        },
+        {
+          "name": "redemption day 365 coverage",
+          "actual": 59.96393393393393,
+          "limit": 49.199999999999996,
+          "op": ">=",
+          "pass_": true,
+          "slack": 10.763933933933936
+        },
+        {
+          "name": "credit day 1 coverage",
+          "actual": 17.982006006006007,
+          "limit": 11.999999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 5.982006006006007
+        },
+        {
+          "name": "credit day 7 coverage",
+          "actual": 23.921885885885885,
+          "limit": 15.599999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 8.321885885885887
+        },
+        {
+          "name": "credit day 30 coverage",
+          "actual": 23.921885885885885,
+          "limit": 22.799999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1.1218858858858882
+        },
+        {
+          "name": "credit day 90 coverage",
+          "actual": 47.91587987987988,
+          "limit": 32.4,
+          "op": ">=",
+          "pass_": true,
+          "slack": 15.515879879879881
+        },
+        {
+          "name": "credit day 180 coverage",
+          "actual": 47.91587987987988,
+          "limit": 39.599999999999994,
+          "op": ">=",
+          "pass_": true,
+          "slack": 8.315879879879882
+        },
+        {
+          "name": "credit day 365 coverage",
+          "actual": 59.61587987987988,
+          "limit": 49.199999999999996,
+          "op": ">=",
+          "pass_": true,
+          "slack": 10.415879879879883
+        },
+        {
+          "name": "outage day 1 coverage",
+          "actual": 12.0,
+          "limit": 11.999999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 5e-16
+        },
+        {
+          "name": "outage day 7 coverage",
+          "actual": 24.006006006006007,
+          "limit": 15.599999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 8.406006006006008
+        },
+        {
+          "name": "outage day 30 coverage",
+          "actual": 24.006006006006007,
+          "limit": 22.799999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 1.2060060060060085
+        },
+        {
+          "name": "outage day 90 coverage",
+          "actual": 48.0,
+          "limit": 32.4,
+          "op": ">=",
+          "pass_": true,
+          "slack": 15.600000000000001
+        },
+        {
+          "name": "outage day 180 coverage",
+          "actual": 60.0,
+          "limit": 39.599999999999994,
+          "op": ">=",
+          "pass_": true,
+          "slack": 20.400000000000002
+        },
+        {
+          "name": "outage day 365 coverage",
+          "actual": 60.0,
+          "limit": 49.199999999999996,
+          "op": ">=",
+          "pass_": true,
+          "slack": 10.800000000000002
+        }
+      ],
+      "coverage": [
+        {
+          "scenario": "base",
+          "day": 1,
+          "available": 24.0,
+          "required": 11.999999999999998,
+          "headroom": 12.0,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 7,
+          "available": 24.006006006006007,
+          "required": 15.599999999999998,
+          "headroom": 8.406006006006008,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 30,
+          "available": 24.006006006006007,
+          "required": 22.799999999999997,
+          "headroom": 1.2060060060060085,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 90,
+          "available": 48.0,
+          "required": 32.4,
+          "headroom": 15.600000000000001,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 180,
+          "available": 60.0,
+          "required": 39.599999999999994,
+          "headroom": 20.400000000000002,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 365,
+          "available": 60.0,
+          "required": 49.199999999999996,
+          "headroom": 10.800000000000002,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 1,
+          "available": 12.0,
+          "required": 11.999999999999998,
+          "headroom": 1e-15,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 7,
+          "available": 18.0,
+          "required": 18.0,
+          "headroom": 1.394e-15,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 30,
+          "available": 23.96993993993994,
+          "required": 22.799999999999997,
+          "headroom": 1.1699399399399424,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 90,
+          "available": 47.96393393393393,
+          "required": 32.4,
+          "headroom": 15.563933933933935,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 180,
+          "available": 59.96393393393393,
+          "required": 39.599999999999994,
+          "headroom": 20.363933933933936,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 365,
+          "available": 59.96393393393393,
+          "required": 49.199999999999996,
+          "headroom": 10.763933933933936,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 1,
+          "available": 17.982006006006007,
+          "required": 11.999999999999998,
+          "headroom": 5.982006006006007,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 7,
+          "available": 23.921885885885885,
+          "required": 15.599999999999998,
+          "headroom": 8.321885885885887,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 30,
+          "available": 23.921885885885885,
+          "required": 22.799999999999997,
+          "headroom": 1.1218858858858882,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 90,
+          "available": 47.91587987987988,
+          "required": 32.4,
+          "headroom": 15.515879879879881,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 180,
+          "available": 47.91587987987988,
+          "required": 39.599999999999994,
+          "headroom": 8.315879879879882,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 365,
+          "available": 59.61587987987988,
+          "required": 49.199999999999996,
+          "headroom": 10.415879879879883,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 1,
+          "available": 12.0,
+          "required": 11.999999999999998,
+          "headroom": 5e-16,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 7,
+          "available": 24.006006006006007,
+          "required": 15.599999999999998,
+          "headroom": 8.406006006006008,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 30,
+          "available": 24.006006006006007,
+          "required": 22.799999999999997,
+          "headroom": 1.2060060060060085,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 90,
+          "available": 48.0,
+          "required": 32.4,
+          "headroom": 15.600000000000001,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 180,
+          "available": 60.0,
+          "required": 39.599999999999994,
+          "headroom": 20.400000000000002,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 365,
+          "available": 60.0,
+          "required": 49.199999999999996,
+          "headroom": 10.800000000000002,
+          "pass_": true
+        }
+      ],
+      "rate_shocks": [
+        {
+          "bp": -100,
+          "pnl": 0.12977739108971983
+        },
+        {
+          "bp": -50,
+          "pnl": 0.06488869554485992
+        },
+        {
+          "bp": 50,
+          "pnl": -0.06488869554485992
+        },
+        {
+          "bp": 100,
+          "pnl": -0.12977739108971983
+        }
+      ],
+      "stress_failures": 0,
+      "baseline": {
+        "income": 1.7111999999999998,
+        "yield_pct": 2.8519999999999994,
+        "stress_failures": 3
+      }
+    },
+    {
+      "currency": "USD",
+      "cash": 45.0,
+      "fx": 0.78,
+      "income": 1.843191891891892,
+      "yield_pct": 4.095981981981982,
+      "duration": 0.21629565181619972,
+      "credit_pct": 50.0,
+      "allocation": [
+        {
+          "id": "cash",
+          "name": "Bank deposit",
+          "issuer": "Bank A",
+          "type": "Deposit",
+          "days": 0,
+          "duration": 0,
+          "credit": 1,
+          "cap": 35.0,
+          "gross_yield": 3.35,
+          "fee_bp": 0.0,
+          "net_yield": 3.35,
+          "amount": 9.0,
+          "weight": 20.0
+        },
+        {
+          "id": "gov",
+          "name": "Government MMF",
+          "issuer": "Manager B",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.07,
+          "credit": 0,
+          "cap": 45.0,
+          "gross_yield": 3.9,
+          "fee_bp": 12.0,
+          "net_yield": 3.78,
+          "amount": 4.504504504504503,
+          "weight": 10.010010010010006
+        },
+        {
+          "id": "prime",
+          "name": "Prime MMF",
+          "issuer": "Manager C",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.12,
+          "credit": 1,
+          "cap": 30.0,
+          "gross_yield": 4.21,
+          "fee_bp": 15.0,
+          "net_yield": 4.06,
+          "amount": 4.495495495495497,
+          "weight": 9.989989989989994
+        },
+        {
+          "id": "bill30",
+          "name": "30-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 30,
+          "duration": 0.0821917808219178,
+          "credit": 0,
+          "cap": 40.0,
+          "gross_yield": 4.09,
+          "fee_bp": 2.0,
+          "net_yield": 4.07,
+          "amount": 0.0,
+          "weight": 0.0
+        },
+        {
+          "id": "bill90",
+          "name": "90-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 90,
+          "duration": 0.2465753424657534,
+          "credit": 0,
+          "cap": 40.0,
+          "gross_yield": 4.3,
+          "fee_bp": 2.0,
+          "net_yield": 4.28,
+          "amount": 17.995495495495497,
+          "weight": 39.98998998998999
+        },
+        {
+          "id": "cp",
+          "name": "180-day commercial paper",
+          "issuer": "Issuer D",
+          "type": "CP",
+          "days": 180,
+          "duration": 0.4931506849315068,
+          "credit": 1,
+          "cap": 20.0,
+          "gross_yield": 4.7,
+          "fee_bp": 5.0,
+          "net_yield": 4.65,
+          "amount": 9.0,
+          "weight": 20.0
+        },
+        {
+          "id": "ultra",
+          "name": "Ultra-short bond fund",
+          "issuer": "Manager E",
+          "type": "Bond fund",
+          "days": 2,
+          "duration": 0.65,
+          "credit": 1,
+          "cap": 20.0,
+          "gross_yield": 4.6,
+          "fee_bp": 22.0,
+          "net_yield": 4.38,
+          "amount": 0.004504504504502904,
+          "weight": 0.010010010010006454
+        },
+        {
+          "id": "sma",
+          "name": "Illustrative 90-day separate account sleeve",
+          "issuer": "Manager F",
+          "type": "SMA",
+          "days": 90,
+          "duration": 0.22,
+          "credit": 1,
+          "cap": 25.0,
+          "gross_yield": 4.45,
+          "fee_bp": 18.0,
+          "net_yield": 4.2700000000000005,
+          "amount": 0.0,
+          "weight": 0.0
+        }
+      ],
+      "checks": [
+        {
+          "name": "Budget",
+          "actual": 45.0,
+          "limit": 45.0,
+          "op": "=",
+          "pass_": true,
+          "slack": -9.6e-17
+        },
+        {
+          "name": "cash non-negative",
+          "actual": 9.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 9.0
+        },
+        {
+          "name": "cash cap",
+          "actual": 9.0,
+          "limit": 15.75,
+          "op": "<=",
+          "pass_": true,
+          "slack": 6.75
+        },
+        {
+          "name": "gov non-negative",
+          "actual": 4.504504504504503,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 4.504504504504503
+        },
+        {
+          "name": "gov cap",
+          "actual": 4.504504504504503,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 15.745495495495497
+        },
+        {
+          "name": "prime non-negative",
+          "actual": 4.495495495495497,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 4.495495495495497
+        },
+        {
+          "name": "prime cap",
+          "actual": 4.495495495495497,
+          "limit": 13.5,
+          "op": "<=",
+          "pass_": true,
+          "slack": 9.004504504504503
+        },
+        {
+          "name": "bill30 non-negative",
+          "actual": 0.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "bill30 cap",
+          "actual": 0.0,
+          "limit": 18.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 18.0
+        },
+        {
+          "name": "bill90 non-negative",
+          "actual": 17.995495495495497,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 17.995495495495497
+        },
+        {
+          "name": "bill90 cap",
+          "actual": 17.995495495495497,
+          "limit": 18.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 0.004504504504503
+        },
+        {
+          "name": "cp non-negative",
+          "actual": 9.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 9.0
+        },
+        {
+          "name": "cp cap",
+          "actual": 9.0,
+          "limit": 9.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "ultra non-negative",
+          "actual": 0.004504504504502904,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.004504504504502904
+        },
+        {
+          "name": "ultra cap",
+          "actual": 0.004504504504502904,
+          "limit": 9.0,
+          "op": "<=",
+          "pass_": true,
+          "slack": 8.995495495495497
+        },
+        {
+          "name": "sma non-negative",
+          "actual": 0.0,
+          "limit": 0.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.0
+        },
+        {
+          "name": "sma cap",
+          "actual": 0.0,
+          "limit": 11.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 11.25
+        },
+        {
+          "name": "Bank A concentration",
+          "actual": 9.0,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 11.25
+        },
+        {
+          "name": "Issuer D concentration",
+          "actual": 9.0,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 11.25
+        },
+        {
+          "name": "Manager B concentration",
+          "actual": 4.504504504504503,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 15.745495495495497
+        },
+        {
+          "name": "Manager C concentration",
+          "actual": 4.495495495495497,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 15.754504504504503
+        },
+        {
+          "name": "Manager E concentration",
+          "actual": 0.004504504504502904,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 20.245495495495497
+        },
+        {
+          "name": "Manager F concentration",
+          "actual": 0.0,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 20.25
+        },
+        {
+          "name": "Sovereign concentration",
+          "actual": 17.995495495495497,
+          "limit": 20.25,
+          "op": "<=",
+          "pass_": true,
+          "slack": 2.254504504504503
+        },
+        {
+          "name": "Credit category cap",
+          "actual": 22.5,
+          "limit": 22.5,
+          "op": "<=",
+          "pass_": true,
+          "slack": 9.6e-17
+        },
+        {
+          "name": "Dollar duration (native millions \u00d7 years)",
+          "actual": 9.733304331728988,
+          "limit": 15.75,
+          "op": "<=",
+          "pass_": true,
+          "slack": 6.016695668271012
+        },
+        {
+          "name": "base day 1 coverage",
+          "actual": 18.0,
+          "limit": 9.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 9.0
+        },
+        {
+          "name": "base day 7 coverage",
+          "actual": 18.004504504504503,
+          "limit": 11.7,
+          "op": ">=",
+          "pass_": true,
+          "slack": 6.304504504504504
+        },
+        {
+          "name": "base day 30 coverage",
+          "actual": 18.004504504504503,
+          "limit": 17.099999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.9045045045045043
+        },
+        {
+          "name": "base day 90 coverage",
+          "actual": 36.0,
+          "limit": 24.299999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 11.700000000000001
+        },
+        {
+          "name": "base day 180 coverage",
+          "actual": 45.0,
+          "limit": 29.7,
+          "op": ">=",
+          "pass_": true,
+          "slack": 15.300000000000002
+        },
+        {
+          "name": "base day 365 coverage",
+          "actual": 45.0,
+          "limit": 36.9,
+          "op": ">=",
+          "pass_": true,
+          "slack": 8.100000000000001
+        },
+        {
+          "name": "redemption day 1 coverage",
+          "actual": 9.0,
+          "limit": 9.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 5e-16
+        },
+        {
+          "name": "redemption day 7 coverage",
+          "actual": 13.499999999999998,
+          "limit": 13.5,
+          "op": ">=",
+          "pass_": true,
+          "slack": -7.03e-16
+        },
+        {
+          "name": "redemption day 30 coverage",
+          "actual": 17.977454954954954,
+          "limit": 17.099999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.8774549549549546
+        },
+        {
+          "name": "redemption day 90 coverage",
+          "actual": 35.97295045045045,
+          "limit": 24.299999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 11.672950450450452
+        },
+        {
+          "name": "redemption day 180 coverage",
+          "actual": 44.97295045045045,
+          "limit": 29.7,
+          "op": ">=",
+          "pass_": true,
+          "slack": 15.272950450450452
+        },
+        {
+          "name": "redemption day 365 coverage",
+          "actual": 44.97295045045045,
+          "limit": 36.9,
+          "op": ">=",
+          "pass_": true,
+          "slack": 8.072950450450453
+        },
+        {
+          "name": "credit day 1 coverage",
+          "actual": 13.486504504504502,
+          "limit": 9.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 4.486504504504503
+        },
+        {
+          "name": "credit day 7 coverage",
+          "actual": 17.941414414414414,
+          "limit": 11.7,
+          "op": ">=",
+          "pass_": true,
+          "slack": 6.241414414414414
+        },
+        {
+          "name": "credit day 30 coverage",
+          "actual": 17.941414414414414,
+          "limit": 17.099999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.8414144144144141
+        },
+        {
+          "name": "credit day 90 coverage",
+          "actual": 35.93690990990991,
+          "limit": 24.299999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 11.636909909909912
+        },
+        {
+          "name": "credit day 180 coverage",
+          "actual": 35.93690990990991,
+          "limit": 29.7,
+          "op": ">=",
+          "pass_": true,
+          "slack": 6.236909909909912
+        },
+        {
+          "name": "credit day 365 coverage",
+          "actual": 44.71190990990991,
+          "limit": 36.9,
+          "op": ">=",
+          "pass_": true,
+          "slack": 7.811909909909912
+        },
+        {
+          "name": "outage day 1 coverage",
+          "actual": 9.0,
+          "limit": 9.0,
+          "op": ">=",
+          "pass_": true,
+          "slack": 5e-16
+        },
+        {
+          "name": "outage day 7 coverage",
+          "actual": 18.004504504504503,
+          "limit": 11.7,
+          "op": ">=",
+          "pass_": true,
+          "slack": 6.304504504504504
+        },
+        {
+          "name": "outage day 30 coverage",
+          "actual": 18.004504504504503,
+          "limit": 17.099999999999998,
+          "op": ">=",
+          "pass_": true,
+          "slack": 0.9045045045045043
+        },
+        {
+          "name": "outage day 90 coverage",
+          "actual": 36.0,
+          "limit": 24.299999999999997,
+          "op": ">=",
+          "pass_": true,
+          "slack": 11.700000000000001
+        },
+        {
+          "name": "outage day 180 coverage",
+          "actual": 45.0,
+          "limit": 29.7,
+          "op": ">=",
+          "pass_": true,
+          "slack": 15.300000000000002
+        },
+        {
+          "name": "outage day 365 coverage",
+          "actual": 45.0,
+          "limit": 36.9,
+          "op": ">=",
+          "pass_": true,
+          "slack": 8.100000000000001
+        }
+      ],
+      "coverage": [
+        {
+          "scenario": "base",
+          "day": 1,
+          "available": 18.0,
+          "required": 9.0,
+          "headroom": 9.0,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 7,
+          "available": 18.004504504504503,
+          "required": 11.7,
+          "headroom": 6.304504504504504,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 30,
+          "available": 18.004504504504503,
+          "required": 17.099999999999998,
+          "headroom": 0.9045045045045043,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 90,
+          "available": 36.0,
+          "required": 24.299999999999997,
+          "headroom": 11.700000000000001,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 180,
+          "available": 45.0,
+          "required": 29.7,
+          "headroom": 15.300000000000002,
+          "pass_": true
+        },
+        {
+          "scenario": "base",
+          "day": 365,
+          "available": 45.0,
+          "required": 36.9,
+          "headroom": 8.100000000000001,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 1,
+          "available": 9.0,
+          "required": 9.0,
+          "headroom": 5e-16,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 7,
+          "available": 13.499999999999998,
+          "required": 13.5,
+          "headroom": -7.03e-16,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 30,
+          "available": 17.977454954954954,
+          "required": 17.099999999999998,
+          "headroom": 0.8774549549549546,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 90,
+          "available": 35.97295045045045,
+          "required": 24.299999999999997,
+          "headroom": 11.672950450450452,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 180,
+          "available": 44.97295045045045,
+          "required": 29.7,
+          "headroom": 15.272950450450452,
+          "pass_": true
+        },
+        {
+          "scenario": "redemption",
+          "day": 365,
+          "available": 44.97295045045045,
+          "required": 36.9,
+          "headroom": 8.072950450450453,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 1,
+          "available": 13.486504504504502,
+          "required": 9.0,
+          "headroom": 4.486504504504503,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 7,
+          "available": 17.941414414414414,
+          "required": 11.7,
+          "headroom": 6.241414414414414,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 30,
+          "available": 17.941414414414414,
+          "required": 17.099999999999998,
+          "headroom": 0.8414144144144141,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 90,
+          "available": 35.93690990990991,
+          "required": 24.299999999999997,
+          "headroom": 11.636909909909912,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 180,
+          "available": 35.93690990990991,
+          "required": 29.7,
+          "headroom": 6.236909909909912,
+          "pass_": true
+        },
+        {
+          "scenario": "credit",
+          "day": 365,
+          "available": 44.71190990990991,
+          "required": 36.9,
+          "headroom": 7.811909909909912,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 1,
+          "available": 9.0,
+          "required": 9.0,
+          "headroom": 5e-16,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 7,
+          "available": 18.004504504504503,
+          "required": 11.7,
+          "headroom": 6.304504504504504,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 30,
+          "available": 18.004504504504503,
+          "required": 17.099999999999998,
+          "headroom": 0.9045045045045043,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 90,
+          "available": 36.0,
+          "required": 24.299999999999997,
+          "headroom": 11.700000000000001,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 180,
+          "available": 45.0,
+          "required": 29.7,
+          "headroom": 15.300000000000002,
+          "pass_": true
+        },
+        {
+          "scenario": "outage",
+          "day": 365,
+          "available": 45.0,
+          "required": 36.9,
+          "headroom": 8.100000000000001,
+          "pass_": true
+        }
+      ],
+      "rate_shocks": [
+        {
+          "bp": -100,
+          "pnl": 0.09733304331728988
+        },
+        {
+          "bp": -50,
+          "pnl": 0.04866652165864494
+        },
+        {
+          "bp": 50,
+          "pnl": -0.04866652165864494
+        },
+        {
+          "bp": 100,
+          "pnl": -0.09733304331728988
+        }
+      ],
+      "stress_failures": 0,
+      "baseline": {
+        "income": 1.9359000000000002,
+        "yield_pct": 4.3020000000000005,
+        "stress_failures": 3
+      }
+    }
+  ],
+  "summary": {
+    "cash_gbp": 186.7,
+    "income_gbp": 6.54899836036036,
+    "yield_pct": 3.5077655920516126,
+    "baseline_income_gbp": 6.933634,
+    "resilience_cost_gbp": 0.3846356396396393,
+    "checks": 150,
+    "stress_failures": 0,
+    "baseline_stress_failures": 9,
+    "rate_up_100_pnl_gbp": -0.40382398194084496
+  },
+  "assumptions": [
+    "Native currency obligations cannot be funded by another currency. FX only translates reporting totals.",
+    "Yield is an annualised net-of-modelled-fees starting run-rate, not realised performance. No reinvestment, taxes or future rates modelled.",
+    "Cumulative proceeds assume liquidation at modeled earliest availability; no intraday calendars, settlement cutoffs or second-round effects.",
+    "Scenario haircuts and delays are synthetic, not calibrated risk forecasts. Rate sensitivity is separate first-order mark-to-market approximation.",
+    "Credit category and issuer caps are illustrative policy controls, not regulation or a fund look-through. SMA is a simplified sleeve."
+  ]
+}

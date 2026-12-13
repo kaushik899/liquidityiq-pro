@@ -1,0 +1,373 @@
+{
+  "client": "Aster Industrial Group (fictional)",
+  "as_of": "2026-12-07",
+  "data_status": "SYNTHETIC",
+  "policy": {
+    "issuer_cap": 45,
+    "credit_cap": 50,
+    "max_duration": 0.35
+  },
+  "robust": true,
+  "currency_cases": [
+    {
+      "currency": "GBP",
+      "cash": 100,
+      "reserve": 8.0,
+      "due": [
+        12.0,
+        6.0,
+        12.0,
+        16.0,
+        12.0,
+        16.0
+      ],
+      "fx_to_gbp": 1,
+      "products": [
+        {
+          "id": "cash",
+          "name": "Bank deposit",
+          "issuer": "Bank A",
+          "type": "Deposit",
+          "days": 0,
+          "duration": 0,
+          "credit": 1,
+          "cap": 35,
+          "gross_yield": 3.0,
+          "fee_bp": 0,
+          "net_yield": 3.0
+        },
+        {
+          "id": "gov",
+          "name": "Government MMF",
+          "issuer": "Manager B",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.07,
+          "credit": 0,
+          "cap": 45,
+          "gross_yield": 3.55,
+          "fee_bp": 12,
+          "net_yield": 3.43
+        },
+        {
+          "id": "prime",
+          "name": "Prime MMF",
+          "issuer": "Manager C",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.12,
+          "credit": 1,
+          "cap": 30,
+          "gross_yield": 3.86,
+          "fee_bp": 15,
+          "net_yield": 3.71
+        },
+        {
+          "id": "bill30",
+          "name": "30-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 30,
+          "duration": 0.0821917808219178,
+          "credit": 0,
+          "cap": 40,
+          "gross_yield": 3.74,
+          "fee_bp": 2,
+          "net_yield": 3.72
+        },
+        {
+          "id": "bill90",
+          "name": "90-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 90,
+          "duration": 0.2465753424657534,
+          "credit": 0,
+          "cap": 40,
+          "gross_yield": 3.95,
+          "fee_bp": 2,
+          "net_yield": 3.93
+        },
+        {
+          "id": "cp",
+          "name": "180-day commercial paper",
+          "issuer": "Issuer D",
+          "type": "CP",
+          "days": 180,
+          "duration": 0.4931506849315068,
+          "credit": 1,
+          "cap": 20,
+          "gross_yield": 4.35,
+          "fee_bp": 5,
+          "net_yield": 4.3
+        },
+        {
+          "id": "ultra",
+          "name": "Ultra-short bond fund",
+          "issuer": "Manager E",
+          "type": "Bond fund",
+          "days": 2,
+          "duration": 0.65,
+          "credit": 1,
+          "cap": 20,
+          "gross_yield": 4.25,
+          "fee_bp": 22,
+          "net_yield": 4.03
+        },
+        {
+          "id": "sma",
+          "name": "Illustrative 90-day separate account sleeve",
+          "issuer": "Manager F",
+          "type": "SMA",
+          "days": 90,
+          "duration": 0.22,
+          "credit": 1,
+          "cap": 25,
+          "gross_yield": 4.1,
+          "fee_bp": 18,
+          "net_yield": 3.92
+        }
+      ]
+    },
+    {
+      "currency": "EUR",
+      "cash": 60,
+      "reserve": 4.8,
+      "due": [
+        7.199999999999999,
+        3.5999999999999996,
+        7.199999999999999,
+        9.6,
+        7.199999999999999,
+        9.6
+      ],
+      "fx_to_gbp": 0.86,
+      "products": [
+        {
+          "id": "cash",
+          "name": "Bank deposit",
+          "issuer": "Bank A",
+          "type": "Deposit",
+          "days": 0,
+          "duration": 0,
+          "credit": 1,
+          "cap": 35,
+          "gross_yield": 1.9,
+          "fee_bp": 0,
+          "net_yield": 1.9
+        },
+        {
+          "id": "gov",
+          "name": "Government MMF",
+          "issuer": "Manager B",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.07,
+          "credit": 0,
+          "cap": 45,
+          "gross_yield": 2.45,
+          "fee_bp": 12,
+          "net_yield": 2.33
+        },
+        {
+          "id": "prime",
+          "name": "Prime MMF",
+          "issuer": "Manager C",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.12,
+          "credit": 1,
+          "cap": 30,
+          "gross_yield": 2.76,
+          "fee_bp": 15,
+          "net_yield": 2.61
+        },
+        {
+          "id": "bill30",
+          "name": "30-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 30,
+          "duration": 0.0821917808219178,
+          "credit": 0,
+          "cap": 40,
+          "gross_yield": 2.64,
+          "fee_bp": 2,
+          "net_yield": 2.62
+        },
+        {
+          "id": "bill90",
+          "name": "90-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 90,
+          "duration": 0.2465753424657534,
+          "credit": 0,
+          "cap": 40,
+          "gross_yield": 2.85,
+          "fee_bp": 2,
+          "net_yield": 2.83
+        },
+        {
+          "id": "cp",
+          "name": "180-day commercial paper",
+          "issuer": "Issuer D",
+          "type": "CP",
+          "days": 180,
+          "duration": 0.4931506849315068,
+          "credit": 1,
+          "cap": 20,
+          "gross_yield": 3.25,
+          "fee_bp": 5,
+          "net_yield": 3.2
+        },
+        {
+          "id": "ultra",
+          "name": "Ultra-short bond fund",
+          "issuer": "Manager E",
+          "type": "Bond fund",
+          "days": 2,
+          "duration": 0.65,
+          "credit": 1,
+          "cap": 20,
+          "gross_yield": 3.15,
+          "fee_bp": 22,
+          "net_yield": 2.93
+        },
+        {
+          "id": "sma",
+          "name": "Illustrative 90-day separate account sleeve",
+          "issuer": "Manager F",
+          "type": "SMA",
+          "days": 90,
+          "duration": 0.22,
+          "credit": 1,
+          "cap": 25,
+          "gross_yield": 3.0,
+          "fee_bp": 18,
+          "net_yield": 2.82
+        }
+      ]
+    },
+    {
+      "currency": "USD",
+      "cash": 45,
+      "reserve": 3.6,
+      "due": [
+        5.3999999999999995,
+        2.6999999999999997,
+        5.3999999999999995,
+        7.2,
+        5.3999999999999995,
+        7.2
+      ],
+      "fx_to_gbp": 0.78,
+      "products": [
+        {
+          "id": "cash",
+          "name": "Bank deposit",
+          "issuer": "Bank A",
+          "type": "Deposit",
+          "days": 0,
+          "duration": 0,
+          "credit": 1,
+          "cap": 35,
+          "gross_yield": 3.35,
+          "fee_bp": 0,
+          "net_yield": 3.35
+        },
+        {
+          "id": "gov",
+          "name": "Government MMF",
+          "issuer": "Manager B",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.07,
+          "credit": 0,
+          "cap": 45,
+          "gross_yield": 3.9,
+          "fee_bp": 12,
+          "net_yield": 3.78
+        },
+        {
+          "id": "prime",
+          "name": "Prime MMF",
+          "issuer": "Manager C",
+          "type": "MMF",
+          "days": 1,
+          "duration": 0.12,
+          "credit": 1,
+          "cap": 30,
+          "gross_yield": 4.21,
+          "fee_bp": 15,
+          "net_yield": 4.06
+        },
+        {
+          "id": "bill30",
+          "name": "30-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 30,
+          "duration": 0.0821917808219178,
+          "credit": 0,
+          "cap": 40,
+          "gross_yield": 4.09,
+          "fee_bp": 2,
+          "net_yield": 4.07
+        },
+        {
+          "id": "bill90",
+          "name": "90-day sovereign bill",
+          "issuer": "Sovereign",
+          "type": "Bill",
+          "days": 90,
+          "duration": 0.2465753424657534,
+          "credit": 0,
+          "cap": 40,
+          "gross_yield": 4.3,
+          "fee_bp": 2,
+          "net_yield": 4.28
+        },
+        {
+          "id": "cp",
+          "name": "180-day commercial paper",
+          "issuer": "Issuer D",
+          "type": "CP",
+          "days": 180,
+          "duration": 0.4931506849315068,
+          "credit": 1,
+          "cap": 20,
+          "gross_yield": 4.7,
+          "fee_bp": 5,
+          "net_yield": 4.65
+        },
+        {
+          "id": "ultra",
+          "name": "Ultra-short bond fund",
+          "issuer": "Manager E",
+          "type": "Bond fund",
+          "days": 2,
+          "duration": 0.65,
+          "credit": 1,
+          "cap": 20,
+          "gross_yield": 4.6,
+          "fee_bp": 22,
+          "net_yield": 4.38
+        },
+        {
+          "id": "sma",
+          "name": "Illustrative 90-day separate account sleeve",
+          "issuer": "Manager F",
+          "type": "SMA",
+          "days": 90,
+          "duration": 0.22,
+          "credit": 1,
+          "cap": 25,
+          "gross_yield": 4.45,
+          "fee_bp": 18,
+          "net_yield": 4.27
+        }
+      ]
+    }
+  ]
+}

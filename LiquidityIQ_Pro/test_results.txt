@@ -1,0 +1,37 @@
+test_all_constraints (test_project.EngineTests.test_all_constraints) ... ok
+test_base_mode_fails_stresses (test_project.EngineTests.test_base_mode_fails_stresses) ... ok
+test_budget (test_project.EngineTests.test_budget) ... ok
+test_cash_scale (test_project.EngineTests.test_cash_scale) ... ok
+test_catalog_tampering (test_project.EngineTests.test_catalog_tampering) ... ok
+test_default_totals (test_project.EngineTests.test_default_totals) ... ok
+test_duplicates (test_project.EngineTests.test_duplicates) ... ok
+test_fx_only_translation (test_project.EngineTests.test_fx_only_translation) ... ok
+test_impossible_policy (test_project.EngineTests.test_impossible_policy) ... ok
+test_independent_income (test_project.EngineTests.test_independent_income) ... ok
+test_missing_currency (test_project.EngineTests.test_missing_currency) ... ok
+test_nan (test_project.EngineTests.test_nan) ... ok
+test_negative_fee (test_project.EngineTests.test_negative_fee) ... ok
+test_random_scaled_scenarios (test_project.EngineTests.test_random_scaled_scenarios) ... ok
+test_rate_shock (test_project.EngineTests.test_rate_shock) ... ok
+test_reject_non_synthetic (test_project.EngineTests.test_reject_non_synthetic) ... ok
+test_reject_overcommitment (test_project.EngineTests.test_reject_overcommitment) ... ok
+test_stress (test_project.EngineTests.test_stress) ... ok
+test_stress_manual (test_project.EngineTests.test_stress_manual) ... ok
+test_tradeoff (test_project.EngineTests.test_tradeoff) ... ok
+test_verify_bad_weights (test_project.EngineTests.test_verify_bad_weights) ... ok
+test_wrong_date (test_project.EngineTests.test_wrong_date) ... ok
+test_ai_invalid (test_project.WorkflowTests.test_ai_invalid) ... ok
+test_ai_whitelist (test_project.WorkflowTests.test_ai_whitelist) ... ok
+test_audit_review (test_project.WorkflowTests.test_audit_review) ... ok
+test_block_stress_approval (test_project.WorkflowTests.test_block_stress_approval) ... ok
+test_board_claims (test_project.WorkflowTests.test_board_claims) ... ok
+test_rfp_guarantee (test_project.WorkflowTests.test_rfp_guarantee) ... ok
+test_rfp_supported (test_project.WorkflowTests.test_rfp_supported) ... ok
+test_rfp_unknown (test_project.WorkflowTests.test_rfp_unknown) ... ok
+test_rfp_unsupported (test_project.WorkflowTests.test_rfp_unsupported) ... ok
+test_tamper (test_project.WorkflowTests.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.302s
+
+OK

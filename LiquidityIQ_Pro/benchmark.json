@@ -1,0 +1,142 @@
+{
+  "iterations": 100,
+  "tests_passed": 32,
+  "median_ms": 9.520731000000001,
+  "p95_ms": 10.44963865,
+  "rfp_median_ms": 1.2565925,
+  "rfp_p95_ms": 1.4887783499999998,
+  "scope": "Warm three-currency optimisation (base + robust), Decimal verification and deterministic board report; separately timed local ML RFP retrieval. Excludes HTTP, SQLite, browser, external AI and human review.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "ml_evaluation": {
+    "training_examples": 49,
+    "authored_development_questions": 12,
+    "raw_top1_correct": 10,
+    "guarded_contains_expected": 12,
+    "note": "Small authored development set inspected during refinement; not independent validation or real-client evaluation. Unsupported requests may abstain and relevance is imperfect. No claim of production accuracy.",
+    "rows": [
+      {
+        "question": "How large is the combined treasury balance?",
+        "expected": "F01",
+        "top_raw_ml": "F01",
+        "correct": true,
+        "guarded_ids": [
+          "F01",
+          "F09"
+        ]
+      },
+      {
+        "question": "What are the net annualised earnings?",
+        "expected": "F02",
+        "top_raw_ml": "F02",
+        "correct": true,
+        "guarded_ids": [
+          "F02"
+        ]
+      },
+      {
+        "question": "How much cash is missing during redemption stress?",
+        "expected": "F03",
+        "top_raw_ml": "F03",
+        "correct": true,
+        "guarded_ids": [
+          "F03",
+          "F01"
+        ]
+      },
+      {
+        "question": "What income is forgone for a more resilient portfolio?",
+        "expected": "F04",
+        "top_raw_ml": "F03",
+        "correct": false,
+        "guarded_ids": [
+          "F02",
+          "F03",
+          "F04"
+        ]
+      },
+      {
+        "question": "How is compliance with issuer limits checked?",
+        "expected": "F05",
+        "top_raw_ml": "F05",
+        "correct": true,
+        "guarded_ids": [
+          "F05"
+        ]
+      },
+      {
+        "question": "What is the effect of a 100 basis point rate increase?",
+        "expected": "F06",
+        "top_raw_ml": "F06",
+        "correct": true,
+        "guarded_ids": [
+          "F06"
+        ]
+      },
+      {
+        "question": "Is the input pricing synthetic or live?",
+        "expected": "F07",
+        "top_raw_ml": "F06",
+        "correct": false,
+        "guarded_ids": [
+          "F07"
+        ]
+      },
+      {
+        "question": "Do currencies fund each other?",
+        "expected": "F08",
+        "top_raw_ml": "F08",
+        "correct": true,
+        "guarded_ids": [
+          "F08",
+          "F01",
+          "F09"
+        ]
+      },
+      {
+        "question": "Which instruments are in your catalogue?",
+        "expected": "F09",
+        "top_raw_ml": "F09",
+        "correct": true,
+        "guarded_ids": [
+          "F09"
+        ]
+      },
+      {
+        "question": "Who signs off a run?",
+        "expected": "F10",
+        "top_raw_ml": "F10",
+        "correct": true,
+        "guarded_ids": [
+          "F10",
+          "F04"
+        ]
+      },
+      {
+        "question": "Can the model invent numbers?",
+        "expected": "F11",
+        "top_raw_ml": "F11",
+        "correct": true,
+        "guarded_ids": [
+          "F11",
+          "F10"
+        ]
+      },
+      {
+        "question": "What is required for a tokenised fund pilot?",
+        "expected": "F12",
+        "top_raw_ml": "F12",
+        "correct": true,
+        "guarded_ids": [
+          "F12",
+          "F09"
+        ]
+      }
+    ]
+  }
+}

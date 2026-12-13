@@ -1,0 +1,18 @@
+DRAFT — synthetic case
+Liquidity oversight | Board briefing
+Executive summary
+[F01] GBP-equivalent cash is £186.700m across 3 native currency portfolios.
+[F02] Stress-constrained annualised starting income is £6.549m (3.508%), net of modelled fees; not realised performance.
+[F03] The selected allocation has 0 failed scenario/horizon coverage checks, compared with 9 for the base-only comparator.
+Risk and economics
+[F04] The annualised starting income sacrificed for the selected policy versus base-only is £0.385m. Both allocations use the same synthetic catalogue.
+[F05] All 150 enforced policy checks passed independent decimal recomputation. This does not constitute regulatory approval.
+[F06] A +100bp parallel rate shock implies a first-order mark-to-market change of £-0.404m; separate from funding stress.
+Operating controls
+[F07] Scenario dated 2026-12-07 uses synthetic yields, fees, FX, credit categories and settlement assumptions; no live quotes or firm data.
+[F08] Funding is modelled independently in each currency; FX is used only for GBP reporting. No FX execution or hedging is modelled.
+[F10] All outputs are research drafts until a simulated reviewer approves the exact run snapshot. No trades, real authorization or external distribution occur.
+[F11] The optional external language model selects evidence identifiers only; the application renders verified facts. Numerical calculations and policy checks are independent of AI.
+Validate data, fees, cutoffs and redemption terms against authorised sources.
+Escalate any funding shortfall; do not execute a portfolio automatically.
+Review the trade-off between income and resilience with treasury and risk owners.
